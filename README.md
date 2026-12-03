@@ -1,18 +1,24 @@
 # The End Is Nigh: Funniest Doomsday Prediction
 
-![make.fun](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b.svg)
-![Reward](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/ayangg88/funniest-doomsday-v1/reward.svg)
+[![Bounty](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
+[![Reward](https://make.fun/badge/ayangg88/funniest-doomsday-v1.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
 
 > 14 March 2027: mathematicians find the last digit of pi, and Earth splits at the seam like a cheap suitcase.
 
-[Bounty](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
+## Why it works
 
-Referral code: `ye9vf8mj` — [join make.fun](https://make.fun/?ref=ye9vf8mj).
+The entry is one idea, not two: the date is the reason. Humanity's
+greatest abstract triumph — finally pinning down the last digit of pi —
+is the exact thing that breaks the world, and the apocalypse is described
+with the most mundane image possible, a cheap suitcase splitting at the
+seam. Grand maths, petty ending.
 
 ## How to run
 
-```sh
+```bash
 python3 main.py
 ```
 
-Uses only the Python standard library. Writes the prediction and one trailing newline to `/output/entry.txt` as UTF-8 text.
+The program writes the prediction above to `/output/entry.txt` (one line, 108 characters).
+
+Referral code: `ye9vf8mj`
